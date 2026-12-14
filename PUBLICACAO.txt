@@ -1,0 +1,2 @@
+Preparação privada. Não tornar público nem publicar recursos antes de confirmar as permissões dos titulares. O pacote de temas aprovado permanece separado.
+SHA-256 do pacote original: a25927d2ec9e009382101721a4ea33c5ea95e59c83493f34eb5121d1b88d1ac6

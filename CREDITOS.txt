@@ -1,0 +1,22 @@
+MinimalBlue v1.0
+
+Conceito, direcao de desenvolvimento e testes no PS2: Leandro Vitniski
+Adaptacao e implementacao: ChatGPT (OpenAI)
+
+Base original: MinimalORB
+Autor original: FranciscoAlefe
+Lancamento original: 07/2024
+Relancamento: 17/01/2025 - delta47 PNGoo 8bit (credito original preservado)
+
+Base visual aprovada no PS2; empacotamento final sem alteracao grafica.
+
+REFERENCIAS ORIGINAIS / ORIGINAL SOURCES
+
+Minimalist Theme - SaulitoCop
+https://www.psx-place.com/threads/minimalist-theme.43351/
+
+MinimalORB - akilluminati47
+https://psx-place.com/threads/opl-theme-minimalorb.45812/
+
+Special thanks to the original creators.
+Agradecimentos especiais aos criadores originais.
