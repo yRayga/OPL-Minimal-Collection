@@ -1,16 +1,14 @@
-MinimalBlue v1.0
+OPL MINIMAL COLLECTION v1.0
 
-Conceito, direcao de desenvolvimento e testes no PS2: Leandro Vitniski
-Adaptacao e implementacao: ChatGPT (OpenAI)
+DESENVOLVIMENTO / DEVELOPMENT
 
-Base original: MinimalORB
-Autor original: FranciscoAlefe
-Lancamento original: 07/2024
-Relancamento: 17/01/2025 - delta47 PNGoo 8bit (credito original preservado)
+Leandro Vitniski (yRayga)
+Concept, design direction and PS2 hardware testing.
 
-Base visual aprovada no PS2; empacotamento final sem alteracao grafica.
+ChatGPT (OpenAI)
+Technical implementation and development assistance.
 
-REFERENCIAS ORIGINAIS / ORIGINAL SOURCES
+INSPIRACAO / INSPIRATION
 
 Minimalist Theme - SaulitoCop
 https://www.psx-place.com/threads/minimalist-theme.43351/
@@ -18,5 +16,20 @@ https://www.psx-place.com/threads/minimalist-theme.43351/
 MinimalORB - akilluminati47
 https://psx-place.com/threads/opl-theme-minimalorb.45812/
 
+Historical acknowledgments:
+FranciscoAlefe
+delta47
+
 Special thanks to the original creators.
 Agradecimentos especiais aos criadores originais.
+
+THIRD-PARTY RESOURCES
+
+Roboto Condensed
+Copyright Google.
+See LICENSE-Roboto.txt inside each theme folder.
+
+DISTRIBUICAO / DISTRIBUTION
+
+Free collection for the PlayStation 2 community.
+Colecao gratuita para a comunidade PlayStation 2.

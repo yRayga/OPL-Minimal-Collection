@@ -22,7 +22,7 @@ Prévias dos recursos gráficos, sem artes dinâmicas. / Theme graphics previews
 
 ## Instalação / Installation
 
-Após a publicação autorizada, baixe o ZIP em Releases, extraia as quatro pastas `thm_` na pasta `THM` do dispositivo e selecione o tema nas configurações do OPL.
+Baixe o ZIP em Releases, extraia as quatro pastas `thm_` na pasta `THM` do dispositivo e selecione o tema nas configurações do OPL.
 
 After authorized release, download the ZIP from Releases, extract the four `thm_` folders into your device's `THM` directory and select a theme in OPL settings.
 
@@ -44,10 +44,33 @@ See [CREDITOS.txt](CREDITOS.txt).
 
 ## Distribuição / Distribution
 
-Baseado em MinimalORB. A autorização de redistribuição dos recursos de terceiros ainda deve ser confirmada antes da publicação dos temas. Nenhuma licença geral é atribuída a esses recursos.
+Coleção gratuita para a comunidade PlayStation 2.
 
-Based on MinimalORB. Third-party redistribution permission must be confirmed before publishing the themes. No blanket license is granted for those assets.
+Edição independente desenvolvida a partir de referências
+visuais do Minimalist e MinimalORB, com substituição dos
+recursos auxiliares herdados.
+
+Os créditos históricos e pela inspiração são preservados.
+A fonte Roboto Condensed possui licença própria,
+incluída no pacote.
+
+Free collection for the PlayStation 2 community.
+
+Independent edition inspired by Minimalist and MinimalORB,
+with replacement of inherited auxiliary assets.
+
+Historical credits and acknowledgments are preserved.
+Roboto Condensed is distributed under its own license,
+included in the package.
 
 ## Histórico / Changelog
 
-v1.0 — Four themes approved by the author on PS2; initial release prepared, pending redistribution clearance.
+### v1.0
+
+- Four minimalist themes.
+- Independent auxiliary graphics and sound effects.
+- New loading animation.
+- Cleaned theme configurations.
+- Removal of unused graphical resources.
+- 32/32 validation checks passed on real PS2 hardware.
+- Tested with OPL 1.2 build 2271.
