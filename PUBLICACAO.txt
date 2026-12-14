@@ -1,2 +1,7 @@
-Preparação privada. Não tornar público nem publicar recursos antes de confirmar as permissões dos titulares. O pacote de temas aprovado permanece separado.
-SHA-256 do pacote original: a25927d2ec9e009382101721a4ea33c5ea95e59c83493f34eb5121d1b88d1ac6
+Minimal Collection v1.0
+Publicacao oficial: 14/12/2026
+Edicao Independent R3.
+Distribuicao gratuita.
+Creditos historicos e inspiracoes preservados.
+Consulte CREDITOS.txt e as licencas incluidas.
+10d2186e61bb98b6923d5ecc43f5cf7743b21ca28a4918aa4bb00768f3cc2ec0  Minimal_Collection_v1.0.zip
